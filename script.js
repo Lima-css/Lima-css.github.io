@@ -220,7 +220,8 @@ async function cargarRepositorios() {
     const respuesta = await fetch('https://api.github.com/users/Lima-css/repos?sort=updated&per_page=12');
     if (!respuesta.ok) throw new Error('No se pudieron cargar los repositorios.');
     const repos = await respuesta.json();
-    const publicos = repos.filter((r) => !r.fork && !['activaciones', 'Lima-css'].includes(r.name));
+    const excluidos = ['activaciones', 'lima-css', 'lima-css.github.io', 'portafolio'];
+    const publicos = repos.filter((r) => !r.fork && !excluidos.includes(r.name.toLowerCase()));
     if (!publicos.length) estadoGitHub.textContent = 'No hay repositorios públicos adicionales para mostrar.';
     else estadoGitHub.remove();
     publicos.forEach((r) => {
