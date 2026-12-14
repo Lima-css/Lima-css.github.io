@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L.Lima · Portafolio de desarrollo web</title>
+<meta name="description" content="Portafolio de L.Lima: proyectos web con HTML, CSS y JavaScript.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23a678ff'/></svg>">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<canvas id="cielo" aria-hidden="true"></canvas>
+<div class="progreso" aria-hidden="true"></div>
+
+<header>
+  <nav class="contenedor" aria-label="Principal">
+    <a class="logo" href="#inicio">L.Lima</a>
+    <ul>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio" class="contenedor portada">
+    <div>
+      <p class="saludo"><span class="punto"></span> Hola, soy</p>
+      <h1>L.Lima</h1>
+      <p class="perfil">Desarrollo herramientas web simples para resolver tareas repetitivas.</p>
+      <p class="intro-extra">Exploro la unión entre diseño y funcionalidad para convertir ideas cotidianas en experiencias digitales más claras, ágiles y agradables.</p>
+      <p class="escribiendo">Construyo <span id="tecleo">herramientas web</span><span class="cursor" aria-hidden="true"></span></p>
+      <div class="acciones">
+        <a class="boton" href="#proyectos">Ver proyectos</a>
+        <a class="boton borde" href="https://github.com/Lima-css" target="_blank" rel="noopener">Mi GitHub</a>
+      </div>
+      <div class="portada-detalles"><span>DESARROLLO WEB</span><span>HERRAMIENTAS PRÁCTICAS</span><span>INTERFACES</span></div>
+    </div>
+    <div class="orbita">
+      <img src="https://avatars.githubusercontent.com/u/197427087?v=4" alt="Avatar de L.Lima en GitHub" width="260" height="260">
+      <span aria-hidden="true">HTML</span>
+      <span aria-hidden="true">CSS</span>
+      <span aria-hidden="true">JS</span>
+    </div>
+  </section>
+
+  <div class="contenedor galeria-arte revelar" aria-label="Composición artística digital">
+    <img src="arte-cristal.png" alt="Escultura abstracta de cristal iluminada con tonos violetas" loading="lazy" width="1672" height="941">
+    <div class="galeria-velo" aria-hidden="true"></div>
+    <div class="galeria-texto"><span>EXPLORACIÓN VISUAL / 01</span><p>Ideas que toman <em>forma.</em></p></div>
+  </div>
+
+  <section id="sobre-mi" class="contenedor revelar">
+    <p class="seccion-kicker">01 / UN POCO SOBRE MÍ</p>
+    <h2>Ideas útiles, hechas para personas.</h2>
+    <div class="sobre-grid">
+      <p class="destacado">Me interesa convertir tareas repetitivas en <em>herramientas web</em> simples y rápidas de usar.</p>
+      <div class="sobre-texto"><p>Trabajo con tecnologías web para transformar necesidades cotidianas en interfaces claras y funcionales. Me interesa observar cómo se realiza una tarea y encontrar formas de hacerla más sencilla.</p><p>Desde plantillas hasta extensiones de navegador, me gusta crear soluciones que faciliten el trabajo y sean fáciles de usar. Cada proyecto es una oportunidad para experimentar, mejorar los detalles y seguir aprendiendo.</p><a class="enlace-texto" href="#proyectos">Conoce mi trabajo <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="enfoques" aria-label="Áreas de interés"><div><span>01</span><strong>Interfaces claras</strong><p>Diseños adaptables para distintas pantallas.</p></div><div><span>02</span><strong>Utilidad real</strong><p>Herramientas pensadas para tareas cotidianas.</p></div><div><span>03</span><strong>Interacción web</strong><p>Funciones que hacen más ágil cada paso.</p></div></div>
+  </section>
+
+  <section id="proyectos" class="contenedor revelar">
+    <p class="seccion-kicker">02 / TRABAJO SELECCIONADO</p>
+    <div class="cabecera-seccion"><h2>Proyectos con propósito<span>.</span></h2><p>Una selección de herramientas y experiencias creadas o adaptadas para resolver necesidades concretas.</p></div>
+    <article class="tarjeta principal">
+      <div>
+        <p class="proyecto-kicker">PROYECTO DESTACADO <span>↗</span></p>
+        <h3>Plantillas de Activaciones</h3>
+        <p>Aplicación web para apoyar la gestión de activaciones, rechazos técnicos y derivaciones PEXT. Incluye plantillas para copiar, generador de códigos y conversor de MAC.</p>
+        <p class="detalle-proyecto">Reúne recursos de consulta y acciones frecuentes en un solo espacio, con opciones organizadas para encontrar lo necesario durante la atención.</p>
+        <p class="credito">Desarrollada originalmente por Paolo Crisóstomo. La modifiqué y adapté, incluida la organización de las opciones de la página.</p>
+        <ul class="etiquetas">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+        <a class="boton" href="https://github.com/Lima-css/activaciones" target="_blank" rel="noopener">Ver código</a>
+      </div>
+      <div class="terminal" role="group" aria-labelledby="lenguajes-titulo">
+        <i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i>
+        <h3 id="lenguajes-titulo">Lenguajes del repositorio</h3>
+        <pre>JavaScript  <span aria-hidden="true">████████░░░░░░</span>  44 %
+HTML        <span aria-hidden="true">█████░░░░░░░░░</span>  29 %
+CSS         <span aria-hidden="true">████░░░░░░░░░░</span>  28 %</pre>
+      </div>
+    </article>
+    <div id="mas-proyectos" class="rejilla"></div>
+  </section>
+
+  <section id="habilidades" class="contenedor revelar">
+    <p class="seccion-kicker">03 / CAJA DE HERRAMIENTAS</p>
+    <div class="cabecera-seccion"><h2>Tecnologías que utilizo<span>.</span></h2><p>Las piezas con las que construyo interfaces y herramientas para la web.</p></div>
+    <div class="rejilla">
+      <article class="tarjeta">
+        <span class="habilidad-icono" aria-hidden="true">&lt;/&gt;</span>
+        <h3>HTML</h3>
+        <p>Estructura de páginas y aplicaciones web, con contenido organizado para que cada sección sea fácil de recorrer.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="habilidad-icono" aria-hidden="true">✳</span>
+        <h3>CSS</h3>
+        <p>Presentación visual, composición y diseño adaptable para disfrutar la experiencia en distintas pantallas.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="habilidad-icono" aria-hidden="true">{ }</span>
+        <h3>JavaScript</h3>
+        <p>Funciones interactivas, herramientas prácticas y almacenamiento en el navegador para conectar las ideas con la experiencia.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="proceso" class="contenedor revelar proceso">
+    <p class="seccion-kicker">04 / DE LA IDEA A LA PANTALLA</p>
+    <div class="cabecera-seccion"><h2>Una idea, muchos detalles<span>.</span></h2><p>Me gusta pensar en cada herramienta como una combinación de propósito, claridad y pequeños detalles que hacen la diferencia.</p></div>
+    <div class="proceso-grid">
+      <article><span>01</span><h3>Observar</h3><p>Todo comienza con una necesidad: comprender qué tarea se repite, qué información hace falta y dónde una interfaz puede ayudar.</p></article>
+      <article><span>02</span><h3>Construir</h3><p>Organizar el contenido, dar forma a la experiencia y unir diseño con código para que cada función tenga un lugar claro.</p></article>
+      <article><span>03</span><h3>Refinar</h3><p>Revisar los detalles visuales y la interacción para seguir mejorando la manera en que una herramienta se siente y se utiliza.</p></article>
+    </div>
+    <div class="manifiesto"><span aria-hidden="true">✳</span><p>Las mejores ideas se vuelven útiles cuando alguien puede <em>ponerlas en práctica.</em></p></div>
+  </section>
+
+  <section id="contacto" class="contenedor revelar contacto">
+    <div class="contacto-panel"><p class="seccion-kicker">05 / SIGAMOS EN CONTACTO</p><h2>¿Tienes una idea<br>en mente<span>?</span></h2>
+    <p>Busco una oportunidad para seguir creando. Conoce mis proyectos y conecta conmigo en GitHub.</p>
+    <a class="boton" href="https://github.com/Lima-css" target="_blank" rel="noopener">Visita mi GitHub <span aria-hidden="true">↗</span></a></div>
+  </section>
+</main>
+
+<footer class="contenedor">L.Lima · 2026</footer>
+
+</body>
+</html>
